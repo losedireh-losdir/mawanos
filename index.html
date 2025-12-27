@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitcoin Faucet Premium PRO</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Main Container -->
+  <div class="faucet-container">
+    <!-- Logo -->
+    <div class="logo-container">
+      <img src="assets/logo.png" alt="Bitcoin Faucet PRO" class="logo">
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+      <h1>Bitcoin Faucet</h1>
+      <span class="badge premium-badge">PRO</span>
+    </div>
+
+    <!-- Claim Form -->
+    <h2>Claim Bitcoin Anda</h2>
+
+    <!-- Email Input -->
+    <div class="input-group">
+      <input type="email" id="email" placeholder="example@mail.com" autocomplete="off">
+      <div class="input-icon">📧</div>
+    </div>
+
+    <!-- Claim Button -->
+    <button id="claimBtn" class="claim-button">
+      <span class="btn-icon">₿</span>
+      <span class="btn-text">Claim BTC</span>
+    </button>
+
+    <!-- Status Message -->
+    <div id="status" class="status"></div>
+
+    <!-- Timer -->
+    <div id="timer" class="timer"></div>
+
+    <!-- Reward Display -->
+    <div id="reward" class="reward"></div>
+
+    <!-- Statistics -->
+    <div class="stats">
+      <div class="stat-item">
+        <div class="stat-icon">📊</div>
+        <div class="stat-content">
+          <div class="stat-label">Total Claim</div>
+          <div class="stat-value" id="totalClaim">0</div>
+        </div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">👥</div>
+        <div class="stat-content">
+          <div class="stat-label">Users Online</div>
+          <div class="stat-value" id="usersOnline">0</div>
+        </div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">💰</div>
+        <div class="stat-content">
+          <div class="stat-label">Total Payout</div>
+          <div class="stat-value" id="totalPayout">0 BTC</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features -->
+    <div class="features">
+      <div class="feature">
+        <span>⚡</span> Fast Payouts
+      </div>
+      <div class="feature">
+        <span>🔒</span> Secure
+      </div>
+      <div class="feature">
+        <span>⏰</span> Hourly Claims
+      </div>
+      <div class="feature">
+        <span>✨</span> Premium Rewards
+      </div>
+    </div>
+
+    <!-- Balance Display -->
+    <div class="balance-card">
+      <div class="balance-label">Your Balance</div>
+      <div class="balance-amount" id="balance">0.00000000 BTC</div>
+    </div>
+
+    <!-- Disclaimer -->
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong> Faucet demo - no real BTC payout.
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>&copy; 2024 Bitcoin Faucet PRO. All rights reserved.</p>
+    </div>
+  </div>
+
+  <!-- Progress Bar -->
+  <div id="progressBar" class="progress-bar">
+    <div class="progress-fill"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
